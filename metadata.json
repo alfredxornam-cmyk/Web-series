@@ -1,0 +1,6 @@
+{
+  "name": "Kithline",
+  "description": "Accessible companion service platform with real-time PostgreSQL analytics, customizable user dashboards, encrypted telemetry sync, and role-based administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
